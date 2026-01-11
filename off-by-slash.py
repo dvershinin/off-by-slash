@@ -174,7 +174,7 @@ Found path traversal at:<br/>
             self._helpers.analyzeRequest(baseRequestResponse).getUrl(),
             self._helpers.analyzeRequest(verifyingRequestResponse).getUrl(),
         )
-        # https://github.com/yandex/gixy/blob/master/docs/en/plugins/aliastraversal.md
+        # https://github.com/dvershinin/gixy/blob/master/docs/en/plugins/aliastraversal.md
         background = """
 The alias directive is used to replace path of the specified location. For example, with the following configuration:<br/><br/>
 
